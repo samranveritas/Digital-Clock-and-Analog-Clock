@@ -158,19 +158,60 @@ main {
   text-align: center;
 }
 
-footer {
+
+/* Copyright Footer */
+body {
+  min-height: 100vh;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 1em 1em;
+  flex-direction: column;
+}
+
+main {
+  height: auto;
+  min-height: calc(100vh - 65px);
+  padding: 30px 14px;
+  flex: 1;
+}
+
+.clock-footer {
+  position: static;
   width: 100%;
-  position: fixed;
-  font-size: 1rem;
-  bottom: 0;
-  background: rgb(15, 15, 15);
-  color: white;
+  padding: 18px 15px;
+  background: #0f0f0f;
+  border-top: 1px solid #292929;
   text-align: center;
 }
+
+.clock-footer p {
+  margin: 0;
+  color: #999999;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.clock-footer a {
+  color: #80bfff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.clock-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 450px) {
+  .clock-footer {
+    padding: 14px 10px;
+  }
+
+  .clock-footer p {
+    font-size: 11px;
+  }
+}
+
 
 @media (max-width: 450px) and (orientation: portrait) {
   main {
